@@ -1,0 +1,36 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "main": "server.js",
+  "description": "NovelHub Backend",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "frontend": "cd ../frontend/novelhub-react && npm start",
+    "backend": "nodemon server.js",
+    "both": "concurrently npm:backend npm:frontend",
+    "test": "echo Error: no test specified && exit 1"
+  },
+  "dependencies": {
+    "bad-words": "^4.0.0",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.12.1",
+    "multer": "^1.4.5-lts.1",
+    "pdfkit": "^0.14.0",
+    "react-markdown": "^10.1.0",
+    "react-toastify": "^11.0.5"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.1.10",
+    "postcss": "^8.5.6"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
